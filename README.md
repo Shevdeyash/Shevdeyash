@@ -1,28 +1,69 @@
+
 # Yash Shevde
 
-\<table width="100%">   \<tr>     \<td align="left">       \<strong>Electronics & Telecommunication Engineer · Software Developer\</strong>\<br/>       Building things, solving problems, and exploring what's possible.     \</td>     \<td align="right">       \<a href="[https://www.linkedin.com/in/yashshevde/](https://www.linkedin.com/in/yashshevde/)">LinkedIn\</a> ·       \<a href="[https://www.instagram.com/\_mryashshevde\_/](https://www.instagram.com/_mryashshevde_/)">Instagram\</a> ·       \<a href="mailto\:shevdeyash9\@gmail.com">Email\</a>     \</td>   \</tr> \</table>
+**Electronics & Telecommunication Engineer · Software Developer**
 
-\<p>   \<strong>Tech Stack\</strong>\<br/>\<br/>   \<img alt="JavaScript" src="[https://img.shields.io/badge/JavaScript-161B22?style=flat&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JavaScript-161B22?style=flat\&logo=javascript\&logoColor=F7DF1E)"/>   \<img alt="Python" src="[https://img.shields.io/badge/Python-161B22?style=flat&logo=python&logoColor=3776AB](https://img.shields.io/badge/Python-161B22?style=flat\&logo=python\&logoColor=3776AB)"/>   \<img alt="C" src="[https://img.shields.io/badge/C-161B22?style=flat&logo=c&logoColor=A8B9CC](https://img.shields.io/badge/C-161B22?style=flat\&logo=c\&logoColor=A8B9CC)"/>   \<img alt="C++" src="[https://img.shields.io/badge/C++-161B22?style=flat&logo=cplusplus&logoColor=00599C](https://img.shields.io/badge/C++-161B22?style=flat\&logo=cplusplus\&logoColor=00599C)"/>   \<img alt="HTML5" src="[https://img.shields.io/badge/HTML5-161B22?style=flat&logo=html5&logoColor=E34F26](https://img.shields.io/badge/HTML5-161B22?style=flat\&logo=html5\&logoColor=E34F26)"/>   \<img alt="CSS3" src="[https://img.shields.io/badge/CSS3-161B22?style=flat&logo=css3&logoColor=1572B6](https://img.shields.io/badge/CSS3-161B22?style=flat\&logo=css3\&logoColor=1572B6)"/>   \<img alt="React" src="[https://img.shields.io/badge/React-161B22?style=flat&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-161B22?style=flat\&logo=react\&logoColor=61DAFB)"/>   \<img alt="Next.js" src="[https://img.shields.io/badge/Next.js-161B22?style=flat&logo=nextdotjs&logoColor=FFFFFF](https://img.shields.io/badge/Next.js-161B22?style=flat\&logo=nextdotjs\&logoColor=FFFFFF)"/>   \<img alt="Tailwind CSS" src="[https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat&logo=tailwindcss&logoColor=06B6D4](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat\&logo=tailwindcss\&logoColor=06B6D4)"/>   \<img alt="Bootstrap" src="[https://img.shields.io/badge/Bootstrap-161B22?style=flat&logo=bootstrap&logoColor=7952B3](https://img.shields.io/badge/Bootstrap-161B22?style=flat\&logo=bootstrap\&logoColor=7952B3)"/>   \<img alt="Node.js" src="[https://img.shields.io/badge/Node.js-161B22?style=flat&logo=nodedotjs&logoColor=5FA04E](https://img.shields.io/badge/Node.js-161B22?style=flat\&logo=nodedotjs\&logoColor=5FA04E)"/>   \<img alt="Firebase" src="[https://img.shields.io/badge/Firebase-161B22?style=flat&logo=firebase&logoColor=FFCA28](https://img.shields.io/badge/Firebase-161B22?style=flat\&logo=firebase\&logoColor=FFCA28)"/>   \<img alt="MySQL" src="[https://img.shields.io/badge/MySQL-161B22?style=flat&logo=mysql&logoColor=4479A1](https://img.shields.io/badge/MySQL-161B22?style=flat\&logo=mysql\&logoColor=4479A1)"/>   \<img alt="Arduino" src="[https://img.shields.io/badge/Arduino-161B22?style=flat&logo=arduino&logoColor=00979D](https://img.shields.io/badge/Arduino-161B22?style=flat\&logo=arduino\&logoColor=00979D)"/>   \<img alt="Raspberry Pi" src="[https://img.shields.io/badge/Raspberry_Pi-161B22?style=flat&logo=raspberrypi&logoColor=C51A4A](https://img.shields.io/badge/Raspberry_Pi-161B22?style=flat\&logo=raspberrypi\&logoColor=C51A4A)"/>   \<img alt="ROS2" src="[https://img.shields.io/badge/ROS2-161B22?style=flat&logo=ros&logoColor=22314E](https://img.shields.io/badge/ROS2-161B22?style=flat\&logo=ros\&logoColor=22314E)"/>   \<img alt="TensorFlow" src="[https://img.shields.io/badge/TensorFlow-161B22?style=flat&logo=tensorflow&logoColor=FF6F00](https://img.shields.io/badge/TensorFlow-161B22?style=flat\&logo=tensorflow\&logoColor=FF6F00)"/>   \<img alt="Git" src="[https://img.shields.io/badge/Git-161B22?style=flat&logo=git&logoColor=F05032](https://img.shields.io/badge/Git-161B22?style=flat\&logo=git\&logoColor=F05032)"/>   \<img alt="GitHub" src="[https://img.shields.io/badge/GitHub-161B22?style=flat&logo=github&logoColor=FFFFFF](https://img.shields.io/badge/GitHub-161B22?style=flat\&logo=github\&logoColor=FFFFFF)"/> \</p>
+Building things, solving problems, and exploring what's possible.
 
----
-
-### Featured Projects
-
-\<table width="100%">   \<tr>     \<td width="50%" valign="top">       \<strong>📸 CraftCreator\</strong>\<br/>       \<sub>CLIENT PROJECT · ANUJ GURAV\</sub>       \<p>A photography portfolio built around visual storytelling, responsive galleries, and streamlined media management.\</p>       \<sub>HTML · CSS · JavaScript · ImageKit · Netlify Functions\</sub>       \<p>\<a href="[https://anuj-gurav-photography.netlify.app/](https://anuj-gurav-photography.netlify.app/)">Explore Live Website ↗\</a>\</p>     \</td>     \<td width="50%" valign="top">       \<strong>⚡ SmartWatts\</strong>\<br/>       \<sub>HACKATHON PROJECT · TOP 11 / 90+ TEAMS\</sub>       \<p>An IoT-based energy monitoring system integrating connected hardware with real-time data management.\</p>       \<sub>ESP32 · Firebase Realtime Database\</sub>       \<p>\<a href="[https://github.com/Shevdeyash/Smartmeter](https://github.com/Shevdeyash/Smartmeter)">Explore Repository ↗\</a>\</p>     \</td>   \</tr> \</table>
+[LinkedIn](https://www.linkedin.com/in/yashshevde/) · [Instagram](https://www.instagram.com/_mryashshevde_/) · [Email](mailto:shevdeyash9@gmail.com)
 
 ---
 
-### Beyond the Terminal
+### ⚡ Tech Stack
 
-\<p align="left">
-&#x20; \<a href="[https://steamcommunity.com/profiles/76561199483592101/](https://steamcommunity.com/profiles/76561199483592101/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Steam-161B22?style=for-the-badge&logo=steam&logoColor=white](https://img.shields.io/badge/Steam-161B22?style=for-the-badge\&logo=steam\&logoColor=white)" alt="Steam"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.chess.com/member/Mrlord21](https://www.chess.com/member/Mrlord21)">
-&#x20;   \<img src="[https://img.shields.io/badge/Chess.com-161B22?style=for-the-badge&logo=lichess&logoColor=81B64C](https://img.shields.io/badge/Chess.com-161B22?style=for-the-badge\&logo=lichess\&logoColor=81B64C)" alt="Chess.com"/>
-&#x20; \</a>
-\</p>
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-161B22?style=flat&logo=python&logoColor=3776AB)
+![C](https://img.shields.io/badge/C-161B22?style=flat&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C++-161B22?style=flat&logo=cplusplus&logoColor=00599C)
+![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat&logo=css3&logoColor=1572B6)
+![React](https://img.shields.io/badge/React-161B22?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat&logo=nextdotjs&logoColor=FFFFFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-161B22?style=flat&logo=tailwindcss&logoColor=06B6D4)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-161B22?style=flat&logo=bootstrap&logoColor=7952B3)
+![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat&logo=nodedotjs&logoColor=5FA04E)
+![Firebase](https://img.shields.io/badge/Firebase-161B22?style=flat&logo=firebase&logoColor=FFCA28)
+![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat&logo=mysql&logoColor=4479A1)
+![Arduino](https://img.shields.io/badge/Arduino-161B22?style=flat&logo=arduino&logoColor=00979D)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-161B22?style=flat&logo=raspberrypi&logoColor=C51A4A)
+![ROS2](https://img.shields.io/badge/ROS2-161B22?style=flat&logo=ros&logoColor=22314E)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-161B22?style=flat&logo=tensorflow&logoColor=FF6F00)
+![Git](https://img.shields.io/badge/Git-161B22?style=flat&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat&logo=github&logoColor=FFFFFF)
 
-\<p align="center">
-&#x20; \<i>"Every game has a new level. Every challenge has a new strategy."\</i>
-\</p>
+---
+
+### 🚀 Featured Projects
+
+**📸 CraftCreator — Photography Portfolio**
+
+*Client Project · Anuj Gurav*
+
+A photography portfolio focused on visual storytelling, responsive galleries, and streamlined media management.
+
+`HTML` `CSS` `JavaScript` `ImageKit` `Netlify Functions`
+
+[Explore Live Website ↗](https://anuj-gurav-photography.netlify.app/)
+
+**⚡ SmartWatts — IoT Energy Monitoring**
+
+*Hackathon Project · Top 11 among 90+ Teams*
+
+An IoT-powered energy monitoring system integrating connected hardware with real-time data management.
+
+`ESP32` `Firebase Realtime Database`
+
+[Explore Repository ↗](https://github.com/Shevdeyash/Smartmeter)
+
+---
+
+### 🎮 Beyond the Terminal
+
+[![Steam](https://img.shields.io/badge/Steam-161B22?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561199483592101/)
+[![Chess.com](https://img.shields.io/badge/Chess.com-161B22?style=for-the-badge&logo=lichess&logoColor=81B64C)](https://www.chess.com/member/Mrlord21)
+
+---
+
+<p align="center">
+  <i>"Every game has a new level. Every challenge has a new strategy."</i>
+</p>
