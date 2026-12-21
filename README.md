@@ -5,7 +5,6 @@
   <tr>
     <td align="left">
       <strong>Electronics & Telecommunication Engineer · Software Developer.</strong><br/>
-      Building things, solving problems, and exploring what's possible.
     </td>
     <td align="right">
       <a href="https://www.linkedin.com/in/yashshevde/">LinkedIn</a> ·
